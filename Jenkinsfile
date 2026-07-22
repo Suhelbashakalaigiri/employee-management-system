@@ -68,9 +68,6 @@ pipeline {
             echo "Build Failed"
         }
 
-        always {
-            cleanWs()
-        }
     }
 
 }
